@@ -153,7 +153,7 @@ const Hero = () => {
           className="flex flex-wrap items-center justify-center gap-4"
         >
           <a
-            href="https://github.com/shobithreddy"
+            href="https://github.com/shobithreddy25"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-electric to-violet text-white font-semibold hover:shadow-lg hover:shadow-electric/25 transition-all duration-300 hover:-translate-y-0.5"
@@ -163,7 +163,7 @@ const Hero = () => {
           </a>
 
           <a
-            href="https://linkedin.com/in/shobithreddy"
+            href="https://www.linkedin.com/in/shobith-reddy-2729a1274/"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-2 px-6 py-3 rounded-xl glass hover-glow text-white font-semibold transition-all duration-300 hover:-translate-y-0.5"

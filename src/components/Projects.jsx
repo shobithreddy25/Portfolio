@@ -10,7 +10,7 @@ const projects = [
       'An ML-powered forecasting platform using MGNREGA datasets to predict workforce demand, resource allocation, and expenditure patterns for rural employment schemes.',
     tech: ['Python', 'Scikit-learn', 'Pandas', 'Flask', 'Chart.js'],
     gradient: 'from-blue-500 to-cyan-400',
-    github: 'https://github.com/shobithreddy',
+    github: 'https://github.com/shobithreddy25',
     live: '#',
   },
   {
@@ -19,7 +19,7 @@ const projects = [
       'Real-time underwater object detection system using YOLOv8, capable of identifying marine life and underwater objects with high accuracy from video streams.',
     tech: ['Python', 'YOLOv8', 'OpenCV', 'Flask', 'Deep Learning'],
     gradient: 'from-teal-500 to-emerald-400',
-    github: 'https://github.com/shobithreddy',
+    github: 'https://github.com/shobithreddy25',
     live: '#',
   },
   {
@@ -28,7 +28,7 @@ const projects = [
       'A high-efficiency lossless image compression system implementing the CAP-RC+++ algorithm for superior compression ratios while preserving image quality.',
     tech: ['Python', 'NumPy', 'Image Processing', 'Algorithms'],
     gradient: 'from-violet to-purple-400',
-    github: 'https://github.com/shobithreddy',
+    github: 'https://github.com/shobithreddy25',
     live: '#',
   },
   {
@@ -37,7 +37,7 @@ const projects = [
       'A blockchain-based disaster relief fund management system ensuring transparent, tamper-proof tracking of donations and equitable fund distribution.',
     tech: ['Solidity', 'Ethereum', 'React', 'Web3.js', 'Node.js'],
     gradient: 'from-orange-500 to-yellow-400',
-    github: 'https://github.com/shobithreddy',
+    github: 'https://github.com/shobithreddy25',
     live: '#',
   },
   {
@@ -46,7 +46,7 @@ const projects = [
       'A secure file protection system that implements time-limited access and automatic destruction of sensitive data, ensuring privacy and compliance.',
     tech: ['Python', 'Cryptography', 'Flask', 'AES', 'Security'],
     gradient: 'from-rose-500 to-pink-400',
-    github: 'https://github.com/shobithreddy',
+    github: 'https://github.com/shobithreddy25',
     live: '#',
   },
 ]

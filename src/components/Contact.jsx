@@ -6,8 +6,8 @@ import SectionTitle from './SectionTitle'
 
 const contactInfo = [
   { icon: Mail, label: 'Email', value: 'shobithreddy@email.com', href: 'mailto:shobithreddy@email.com', color: 'from-electric to-cyan' },
-  { icon: Linkedin, label: 'LinkedIn', value: 'linkedin.com/in/shobithreddy', href: 'https://linkedin.com/in/shobithreddy', color: 'from-blue-600 to-blue-400' },
-  { icon: Github, label: 'GitHub', value: 'github.com/shobithreddy', href: 'https://github.com/shobithreddy', color: 'from-gray-600 to-gray-400' },
+  { icon: Linkedin, label: 'LinkedIn', value: 'linkedin.com/in/shobith-reddy-2729a1274', href: 'https://www.linkedin.com/in/shobith-reddy-2729a1274/', color: 'from-blue-600 to-blue-400' },
+  { icon: Github, label: 'GitHub', value: 'github.com/shobithreddy25', href: 'https://github.com/shobithreddy25', color: 'from-gray-600 to-gray-400' },
 ]
 
 const Contact = () => {

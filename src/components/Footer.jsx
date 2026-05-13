@@ -3,8 +3,8 @@ import { Mail, Heart, ArrowUp } from 'lucide-react'
 import { GithubIcon as Github, LinkedinIcon as Linkedin } from './Icons'
 
 const socials = [
-  { icon: Github, href: 'https://github.com/shobithreddy', label: 'GitHub' },
-  { icon: Linkedin, href: 'https://linkedin.com/in/shobithreddy', label: 'LinkedIn' },
+  { icon: Github, href: 'https://github.com/shobithreddy25', label: 'GitHub' },
+  { icon: Linkedin, href: 'https://www.linkedin.com/in/shobith-reddy-2729a1274/', label: 'LinkedIn' },
   { icon: Mail, href: 'mailto:shobithreddy@email.com', label: 'Email' },
 ]
 

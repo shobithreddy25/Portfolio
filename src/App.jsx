@@ -161,10 +161,10 @@ export default function App() {
                 transition={{ duration: 0.5, delay: 0.4 }}
                 className="flex flex-wrap gap-3"
               >
-                <a href="https://github.com/shobithreddy" target="_blank" rel="noopener noreferrer" className="btn-primary">
+                <a href="https://github.com/shobithreddy25" target="_blank" rel="noopener noreferrer" className="btn-primary">
                   <GithubIcon className="w-4 h-4" /> GitHub
                 </a>
-                <a href="https://linkedin.com/in/shobithreddy" target="_blank" rel="noopener noreferrer" className="btn-outline">
+                <a href="https://www.linkedin.com/in/shobith-reddy-2729a1274/" target="_blank" rel="noopener noreferrer" className="btn-outline">
                   <LinkedinIcon className="w-4 h-4" /> LinkedIn
                 </a>
                 <a href="#contact" className="btn-outline">
@@ -345,15 +345,15 @@ export default function App() {
                     <Mail className="w-4 h-4 text-text-muted" />
                     shobithreddy@email.com
                   </a>
-                  <a href="https://linkedin.com/in/shobithreddy" target="_blank" rel="noopener noreferrer"
+                  <a href="https://www.linkedin.com/in/shobith-reddy-2729a1274/" target="_blank" rel="noopener noreferrer"
                     className="flex items-center gap-3 text-sm text-text-secondary hover:text-primary transition-colors">
                     <LinkedinIcon className="w-4 h-4 text-text-muted" />
-                    linkedin.com/in/shobithreddy
+                    linkedin.com/in/shobith-reddy-2729a1274
                   </a>
-                  <a href="https://github.com/shobithreddy" target="_blank" rel="noopener noreferrer"
+                  <a href="https://github.com/shobithreddy25" target="_blank" rel="noopener noreferrer"
                     className="flex items-center gap-3 text-sm text-text-secondary hover:text-primary transition-colors">
                     <GithubIcon className="w-4 h-4 text-text-muted" />
-                    github.com/shobithreddy
+                    github.com/shobithreddy25
                   </a>
                 </div>
               </motion.div>
@@ -396,11 +396,11 @@ export default function App() {
         <div className="section-container flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-text-muted">© {new Date().getFullYear()} M Sai Shobith Reddy. All rights reserved.</p>
           <div className="flex items-center gap-4">
-            <a href="https://github.com/shobithreddy" target="_blank" rel="noopener noreferrer"
+            <a href="https://github.com/shobithreddy25" target="_blank" rel="noopener noreferrer"
               className="text-text-muted hover:text-text transition-colors">
               <GithubIcon className="w-4 h-4" />
             </a>
-            <a href="https://linkedin.com/in/shobithreddy" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.linkedin.com/in/shobith-reddy-2729a1274/" target="_blank" rel="noopener noreferrer"
               className="text-text-muted hover:text-text transition-colors">
               <LinkedinIcon className="w-4 h-4" />
             </a>
